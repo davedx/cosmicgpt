@@ -1,0 +1,15 @@
+# A flux-scheduled mission: faults arrive as a Poisson process from the environment.
+# A solar particle event raises λ over a burst window mid-inference.
+name: mission_solar_storm
+prompt: "the "
+max_new_tokens: 160
+model_seed: 1337
+gen_seed: 0
+fault_seed: 7
+mission:
+  orbit: LEO                 # baseline environment...
+  base_upset_rate_bit_day: 1.0e-7
+  flux_multiplier: 2.0e5     # amplified so one short inference shows effects
+  seconds_per_token: 0.01
+  burst_window_s: [0.6, 1.0]  # ...with a solar flare from 0.6s to 1.0s
+  burst_scale: 30.0           # 30x flux during the burst

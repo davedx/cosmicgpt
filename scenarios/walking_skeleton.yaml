@@ -1,0 +1,9 @@
+# Smallest end-to-end scenario: one weight bit-flip on a seeded nanoGPT.
+name: walking_skeleton
+prompt: "the "
+max_new_tokens: 200
+model_seed: 1337
+gen_seed: 0
+fault_seed: 42
+n_flips: 1
+fault_kind: SEU  # SEU | MBU | STUCK_AT | SEL | SET | SEFI

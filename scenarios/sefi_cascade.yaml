@@ -1,0 +1,9 @@
+# A functional interrupt: NaN injected into an activation cascades into garbage output.
+name: sefi_cascade
+prompt: "the "
+max_new_tokens: 160
+model_seed: 1337
+gen_seed: 0
+fault_seed: 3
+n_flips: 1
+fault_kind: SEFI
