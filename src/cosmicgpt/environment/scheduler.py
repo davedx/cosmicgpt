@@ -37,7 +37,7 @@ class Mission:
     """Duck-typed mission spec (config.Mission mirrors these fields)."""
 
     orbit: str = "LEO"
-    base_upset_rate_bit_day: float = 1.0e-7
+    base_upset_rate_bit_day: float = 1.0e-6  # ~1250 km constellation median; see flux.py
     flux_multiplier: float = 1.0
     seconds_per_token: float = 0.01
     duration_s: float | None = None          # default: generation wall-time

@@ -114,9 +114,11 @@ rate_per_bit_per_sec = base_upset_rate_bit_day / 86400 * orbit.scale
 total_rate = rate_per_bit_per_sec * model.total_bits        # λ for Poisson
 ```
 
-- `base_upset_rate_bit_day` — a single published DRAM/SRAM figure (cited in config).
-- `orbit.scale` — a dimensionless multiplier per preset (LEO≈1, SAA pass≫1, GEO,
-  solar-storm bursts). Presets live in `presets.py` with their source noted.
+- `base_upset_rate_bit_day` — a single DRAM/SRAM figure. **v1**: crudely set to ~1e-6,
+  the median of the target constellation's 500–2000 km band (~1250 km); a hard-coded
+  constant, not yet a function of altitude/inclination.
+- `orbit.scale` — a dimensionless multiplier per preset, relative to that baseline
+  (LEO≈1, SAA pass≫1, GEO, solar-storm bursts). Presets live in `presets.py`.
 - Bursts (SPE/solar flare, SAA pass) modeled as a **time-varying λ(t)** — a piecewise
   or modulated Poisson process over a mission timeline.
 - `model.total_bits` comes straight from the adapter (params × dtype width), so the
