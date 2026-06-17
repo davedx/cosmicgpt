@@ -4,6 +4,11 @@ Simulate what happens to GPT inference under space conditions — cosmic-ray bit
 flips and other radiation-induced faults corrupting a model's weights, activations,
 KV cache, and output.
 
+### 📊 [**View the live reports → davedx.github.io/cosmicgpt**](https://davedx.github.io/cosmicgpt/)
+
+See what radiation does to an AI model's output: a [single-run report](https://davedx.github.io/cosmicgpt/report.html)
+and an [environment comparison](https://davedx.github.io/cosmicgpt/comparison.html).
+
 See [DESIGN.md](DESIGN.md) for goals and the conditions we model, and
 [ARCHITECTURE.md](ARCHITECTURE.md) for the technical design.
 
